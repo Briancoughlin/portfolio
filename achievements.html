@@ -1,62 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Key Achievements — Brian S. Coughlin</title>
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --accent: #38bdf8;
-            --border: #334155;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-primary);
-            line-height: 1.6;
-            padding: 2.5rem 1rem;
-        }
-        .container { max-width: 800px; margin: 0 auto; }
-        .back-link { display: inline-block; margin-bottom: 2rem; color: var(--accent); font-size: 0.95rem; }
-        h1 { font-size: 2.25rem; margin-bottom: 2rem; color: var(--text-primary); border-left: 4px solid var(--accent); padding-left: 0.75rem; letter-spacing: -0.025em; }
-        
-        .case-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 2rem;
-            margin-bottom: 2rem;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-        }
-        .case-meta { font-size: 0.85rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
-        .case-card h2 { font-size: 1.35rem; color: var(--text-primary); margin-bottom: 1rem; }
-        .case-card p { color: var(--text-secondary); margin-bottom: 0.75rem; font-size: 0.95rem; }
-        .case-card strong { color: var(--text-primary); }
-        
-        footer { text-align: center; color: var(--text-secondary); font-size: 0.875rem; border-top: 1px solid var(--border); padding-top: 2rem; margin-top: 4rem; }
-        a { color: var(--accent); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-    </style>
-
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MHNN1TP5FT"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-MHNN1TP5FT');
-    </script>
-</head>
-<body>
-    <div class="container">
-        <a href="index.html" class="back-link">&larr; Back to Portfolio Hub</a>
-        
+---
+layout: default
+title: "Key Achievements — Brian S. Coughlin"
+---
         <h1>Key Architectural Achievements</h1>
 
         <div class="case-card">
@@ -90,10 +35,3 @@
             <p><strong>The Intervention:</strong> Architected and deployed Spell Guard—an automated send-guard for Slack and Jira powered by AutoHotkey, Windows UI Automation, and Claude via an internal AI gateway. It intercepts outbound messages, flags ambiguity or harsh tone, and fails closed to ensure nothing leaves uninspected.</p>
             <p><strong>The Outcome:</strong> Processed 157 messages across 3 weeks of live use, applying fixes to 71% of AI-reviewed messages before sending. Eliminated guesswork from typos for non-native English speakers and neutralized tone drift in high-tempo technical discussions.</p>
         </div>
-
-        <footer>
-            <p>&copy; 2026 Brian S Coughlin. <a href="https://www.linkedin.com/in/brianscoughlin/" target="_blank">LinkedIn</a> | <a href="https://github.com/briancoughlin">GitHub</a></p>
-        </footer>
-    </div>
-</body>
-</html>
