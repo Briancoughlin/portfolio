@@ -1,3 +1,6 @@
+// The site root, two levels above this script (assets/js/).
+const siteRoot = new URL("../../", document.currentScript.src);
+
 document.addEventListener("DOMContentLoaded", function() {
     function loadComponent(id, file) {
         fetch(file)
@@ -12,7 +15,7 @@ document.addEventListener("DOMContentLoaded", function() {
             .catch(error => console.error("Component load error:", error));
     }
 
-    // Use absolute paths starting from the web server root
-    loadComponent('site-header', '/components/header.html');
-    loadComponent('site-footer', '/components/footer.html');
+    // Paths are relative to the site root
+    loadComponent('site-header', new URL('components/header.html', siteRoot));
+    loadComponent('site-footer', new URL('components/footer.html', siteRoot));
 });
