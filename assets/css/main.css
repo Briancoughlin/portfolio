@@ -270,6 +270,8 @@ h3 { margin: 1.5rem 0 0.75rem; }
 .nav-card h3 { color: var(--accent); font-size: 1.25rem; margin: 0 0 0.5rem; }
 .nav-card p { color: var(--text-secondary); font-size: 0.95rem; }
 
+.nav-card.wide { grid-column: 1 / -1; }
+
 /* Case studies and white paper list */
 .case-card, .paper-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 2rem; margin-bottom: 2rem; }
 .case-meta, .paper-meta { font-size: 0.85rem; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem; }

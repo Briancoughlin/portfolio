@@ -10,6 +10,7 @@
 <div class="container">
 <nav class="site-nav" aria-label="Main">
 <a href="{{ '/index.html' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a>
+<a href="{{ '/how-i-work.html' | relative_url }}"{% if page.url == '/how-i-work.html' %} aria-current="page"{% endif %}>How I work</a>
 <a href="{{ '/experience.html' | relative_url }}"{% if page.url == '/experience.html' or page.url == '/achievements.html' %} aria-current="page"{% endif %}>Experience</a>
 <a href="{{ '/projects.html' | relative_url }}"{% if page.url == '/projects.html' %} aria-current="page"{% endif %}>Projects</a>
 <a href="{{ '/artifacts/whitepapers.html' | relative_url }}"{% if page.url == '/artifacts/whitepapers.html' %} aria-current="page"{% endif %}>White papers</a>
