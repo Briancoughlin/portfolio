@@ -1,94 +1,10 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brian S. Coughlin — Senior Product & Infrastructure Leader</title>
-    <style>
-        :root {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --accent: #38bdf8;
-            --border: #334155;
-        }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-primary);
-            line-height: 1.6;
-            padding: 2.5rem 1rem;
-        }
-        .container { max-width: 800px; margin: 0 auto; }
-        header { margin-bottom: 2.5rem; border-bottom: 1px solid var(--border); padding-bottom: 2rem; }
-        h1 { font-size: 2.5rem; color: var(--text-primary); margin-bottom: 0.5rem; letter-spacing: -0.025em; }
-        h2 { font-size: 1.25rem; color: var(--accent); font-weight: 500; margin-bottom: 1.5rem; }
-        
-        .hero-narrative {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 2rem;
-            margin-bottom: 2.5rem;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-        }
-        .hero-narrative p { margin-bottom: 1rem; color: var(--text-secondary); }
-        .hero-narrative p:last-child { margin-bottom: 0; }
-        .hero-narrative strong { color: var(--text-primary); }
-
-        .nav-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-            margin-bottom: 3rem;
-        }
-        @media (max-width: 640px) {
-            .nav-grid { grid-template-columns: 1fr; }
-        }
-        .nav-card {
-            background: var(--card-bg);
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            padding: 1.75rem;
-            text-decoration: none;
-            transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-        }
-        .nav-card:hover {
-            border-color: var(--accent);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 15px -3px rgba(56, 189, 248, 0.1);
-        }
-        .nav-card h3 { color: var(--accent); font-size: 1.25rem; margin-bottom: 0.5rem; }
-        .nav-card p { color: var(--text-secondary); font-size: 0.95rem; }
-
-        footer {
-            text-align: center;
-            color: var(--text-secondary);
-            font-size: 0.875rem;
-            border-top: 1px solid var(--border);
-            padding-top: 2rem;
-            margin-top: 4rem;
-        }
-        a { color: var(--accent); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-    </style>
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MHNN1TP5FT"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-MHNN1TP5FT');
-    </script>
-</head>
-<body>
-    <div class="container">
+---
+layout: default
+title: "Brian S. Coughlin — Senior Product & Infrastructure Leader"
+---
         <header>
             <h1>Brian S. Coughlin</h1>
-            <h2>Senior Product & Infrastructure Leader | Developer Platforms & AI Workflows</h2>
+            <p class="tagline">Senior Product & Infrastructure Leader | Developer Platforms & AI Workflows</p>
         </header>
 
         <!-- Executive Narrative Trailer -->
@@ -108,10 +24,3 @@
                 <p>Read deep-dive strategic frameworks on AI product cycles, agentic collaboration playbooks, and technical platform telemetry.</p>
             </a>
         </div>
-
-        <footer>
-            <p>&copy; 2026 Brian S Coughlin. <a href="https://www.linkedin.com/in/brianscoughlin/" target="_blank">LinkedIn</a> | <a href="https://github.com/briancoughlin">GitHub</a></p>
-        </footer>
-    </div>
-</body>
-</html>

@@ -1,0 +1,7 @@
+title: Brian S. Coughlin
+baseurl: /portfolio
+# GoatCounter site code, for cookie-free visitor counts. Empty means no counting.
+goatcounter: ""
+exclude:
+  - tools
+  - README.md

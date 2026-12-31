@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ page.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+<div class="container">
+<nav class="site-nav" aria-label="Main">
+<a href="{{ '/index.html' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a>
+<a href="{{ '/achievements.html' | relative_url }}"{% if page.url == '/achievements.html' %} aria-current="page"{% endif %}>Achievements</a>
+<a href="{{ '/artifacts/whitepapers.html' | relative_url }}"{% if page.url == '/artifacts/whitepapers.html' %} aria-current="page"{% endif %}>White papers</a>
+</nav>
+<main>
+{{ content }}
+</main>
+<footer>
+<p>&copy; 2026 Brian S Coughlin. <a href="https://www.linkedin.com/in/brianscoughlin/">LinkedIn</a> | <a href="https://github.com/Briancoughlin">GitHub</a></p>
+</footer>
+</div>
+{% if site.goatcounter %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endif %}</body>
+</html>
