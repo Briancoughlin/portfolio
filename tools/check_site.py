@@ -10,7 +10,7 @@ ADDRESSES = """index.html achievements.html experience.html projects.html refere
 artifacts/ai-infrastructure.html artifacts/ai-pm-playbook.html
 artifacts/ai-product-cycle.html artifacts/change-management.html
 artifacts/data-sovereignty.html artifacts/engagement-metrics.html
-artifacts/whitepapers.html artifacts/built-it-anyway.html
+artifacts/whitepapers.html artifacts/built-it-anyway.html artifacts/bagtriage.html
 assets/focusboard.png assets/spellloom.png assets/spellloom-card.png
 endorsements/larry-hryb.html endorsements/osman.html
 assets/ai-cycle-chart.png assets/Brian-Coughlin-CV.pdf""".split()

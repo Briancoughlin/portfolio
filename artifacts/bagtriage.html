@@ -1,0 +1,22 @@
+---
+layout: default
+title: "A few hours, one addon, and how I work"
+description: "How a bag-sorting addon went from a brief to a release in a few hours, and what that says about how I work."
+---
+<h1>A few hours, one addon, and how I work</h1>
+<p>I wanted my bags sorted while I played, instead of one long clean-up when I got to town. I can't code, but I understand code and I understand needs. So I wrote down what I wanted, and in a few hours it went from a brief to a released World of Warcraft addon called BagTriage.</p>
+<p>I think it is a good small picture of how I work.</p>
+<h2>Start with the need</h2>
+<p>The brief said what the thing was for and what it must never do. It must never delete anything without a click, and nothing it did should cost someone an item they would miss. It also said what I didn't know yet. The technical notes in it came from early AI research, and I asked for them to be checked before any code was written.</p>
+<h2>Try the risky part first</h2>
+<p>Before building, a throwaway addon asked the game what it would actually allow. We did the same each time we weren't sure. Then we built one piece at a time, making room first, then equipping, then disenchanting, and I played each one before moving on.</p>
+<h2>Use it, then change it</h2>
+<p>Most of what makes it good came from playing with it. Choosing a spec by typing a command was a chore, so now you click it and it stays highlighted. Disenchanting can't be undone, so I asked for a choice of rarity and warnings on the better items. A Keep button needed a way back, and a list. Then I wanted to see which items I had kept, and to be told if I sold one.</p>
+<p>My aim the whole way was as little friction as possible.</p>
+<h2>Know what you're working with</h2>
+<p>Claude Code wrote the code and the tests. It was fast, and it was not always right. It told me the game could not say which spec I was. I pushed back, it looked at talents instead, and then I realised that wouldn't work either, because you can mix and match talents in this game. So we dropped it and let people choose. That is a better answer than a clever guess.</p>
+<h2>Tests help, but you still have to use the thing</h2>
+<p>I noticed that a second copy of an item was never offered. Later, the Keep button left its popup on screen, even though the tests passed. The game didn't even show an error. We added a temporary trace, I pressed the button once, and it showed exactly where it stopped. By then it had recorded my Keep seven times.</p>
+<h2>Finish it</h2>
+<p>It has a readme that tells how it was built, automatic checks, a protected main branch and a download anyone can use. There are still things it can't do, and the readme says so.</p>
+<p>The code is on <a href="https://github.com/Briancoughlin/BagTriage">GitHub</a>.</p>
