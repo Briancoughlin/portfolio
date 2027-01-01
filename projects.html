@@ -23,5 +23,14 @@ title: "Projects — Brian S. Coughlin"
     <div class="case-meta">Game addon &bull; Lua</div>
     <h2>SpellSmith</h2>
     <p>A World of Warcraft: Forever addon that builds macros by clicking spells, including a one-button macro and timed sequences. It has automated tests, a safety scan and a protected main branch.</p>
+    <h3>How I built it</h3>
+    <p>I can't code. I described what I needed, made the choices and tested it in the game; Claude Code wrote the code and the tests.</p>
+    <ul>
+        <li><strong>Prove the risky part first.</strong> A throwaway test addon checked whether a one-button was even possible. It failed more than once, so we recorded each step and found out why before building the window.</li>
+        <li><strong>Work within the limits.</strong> The game will not let an addon check whether a damage-over-time spell has run out, so it counts casts and says plainly that this is an estimate.</li>
+        <li><strong>Use it, then fix it.</strong> The builder made the window messy, so it got its own tab.</li>
+        <li><strong>Make hidden behaviour visible.</strong> Sequences already restarted after combat but nothing said so. It is now a tick box.</li>
+    </ul>
+    <p><a href="https://github.com/Briancoughlin/SpellSmith/blob/main/docs/design.md#how-it-was-built">The full story &rarr;</a></p>
     <p><a href="https://github.com/Briancoughlin/SpellSmith">Code on GitHub &rarr;</a></p>
 </div>
