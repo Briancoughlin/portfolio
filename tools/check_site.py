@@ -11,7 +11,8 @@ artifacts/ai-infrastructure.html artifacts/ai-pm-playbook.html
 artifacts/ai-product-cycle.html artifacts/change-management.html
 artifacts/data-sovereignty.html artifacts/engagement-metrics.html
 artifacts/whitepapers.html artifacts/built-it-anyway.html
-assets/focusboard.png endorsements/larry-hryb.html endorsements/osman.html
+assets/focusboard.png assets/spellsmith.png assets/spellsmith-card.png
+endorsements/larry-hryb.html endorsements/osman.html
 assets/ai-cycle-chart.png assets/Brian-Coughlin-CV.pdf""".split()
 TRACKERS = ("googletagmanager", "google-analytics", "gtag(", "fonts.googleapis", "fonts.gstatic")
 
